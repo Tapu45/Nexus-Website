@@ -25,6 +25,24 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        <script
+          src="https://seo-fixer.writesonic.com/site-audit/fixer-script/index.js"
+          id="wsAiSeoMb"
+          type="application/javascript"
+        />
+        <script
+          id="wsAiSeoInitScript"
+          dangerouslySetInnerHTML={{
+            __html: `
+              wsSEOfixer.configure({
+                hostURL: 'https://seo-fixer.writesonic.com',
+                siteID: '691497013b6800acad416d50'
+              });
+            `,
+          }}
+        />
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
         suppressHydrationWarning
